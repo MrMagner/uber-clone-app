@@ -182,7 +182,7 @@ The token is missing, invalid, or expired. The response is:
 }
 ```
 
-## Captain Registration Endpoint
+# Captain Registration Endpoint
 
 Registers a captain with their vehicle details and returns an authentication
 token.
