@@ -11,7 +11,6 @@ const UserLogin = () => {
   const submitHandler = (e) =>{
     e.preventDefault()
     setCaptainData({email:email, password: password})
-    console.log(captainData)
     setemail("")
     setpassword("")
   }
@@ -26,7 +25,7 @@ const UserLogin = () => {
         <input value={password} onChange={(e)=>{setpassword(e.target.value)}} className='bg-[#eeeeee] rounded mb-7 px-4 py-2 border w-full text-lg placeholder:text-base' type="password" required placeholder='password' />
         <button className='bg-black text-white rounded w-full p-3 font-semibold'>Login</button>
 
-        <p className='text-center mt-4'> Join a Fleet? <Link to='/signup' className="text-blue-600 ">Register as a Captain</Link></p>
+        <p className='text-center mt-4'> Join a Fleet? <Link to='/captain-signup' className="text-blue-600 ">Register as a Captain</Link></p>
 
       </form>
       </div>
